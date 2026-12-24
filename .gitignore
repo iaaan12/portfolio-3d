@@ -29,3 +29,7 @@ dist-ssr
 # Variables de entorno
 .env
 .env.*
+
+# configuración local con credenciales
+.mcp.json
+.env
