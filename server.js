@@ -72,7 +72,7 @@ app.post(
         try {
             const { name, email, message } = req.body;
 
-            const data = await resend.emails.send({
+            const { data, error } = await resend.emails.send({
                 from: 'Portfolio Contact <onboarding@resend.dev>', // Usar cuenta verificada o default de resend para testing
                 to: ['matiservicios17@gmail.com'], // El correo donde quieres recibir los mensajes
                 subject: `Nuevo mensaje de tu Portfolio de: ${name}`,
@@ -85,6 +85,9 @@ app.post(
                 `,
                 replyTo: email
             });
+
+            // Resend devuelve los fallos en `error`, no lanza una excepción
+            if (error) throw error;
 
             res.status(200).json({ success: true, data });
         } catch (error) {
