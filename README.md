@@ -1,16 +1,27 @@
-# React + Vite
+![Portfolio 3D](.github/cover.webp)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Portfolio 3D
 
-Currently, two official plugins are available:
+Una versión anterior de mi portfolio, hecha como experimento: al entrar elegís un camino y cada uno muestra mi trabajo de una forma distinta, incluida una ciudad en 3D y un juego.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Mi portfolio actual está en **[holasoyian.vercel.app](https://holasoyian.vercel.app)**.
 
-## React Compiler
+## Tecnología
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React 19, Vite, Three.js con React Three Fiber, Framer Motion y Tailwind. El formulario de contacto usa Express y Resend.
 
-## Expanding the ESLint configuration
+## Correrlo en tu computadora
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Dónde está cada cosa
+
+| Archivo | Contenido |
+| --- | --- |
+| `src/components/WelcomeScreen.jsx` | Pantalla de elección |
+| `src/components/CityCanvas.jsx` | Ciudad en 3D |
+| `src/components/RpgGame.jsx` | Juego |
+| `server.js` | Servidor y formulario de contacto |
