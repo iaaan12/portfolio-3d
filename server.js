@@ -14,6 +14,8 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const app = express();
+// Railway agrega un proxy: sin esto el rate limit cuenta a todos los visitantes como una sola IP
+app.set('trust proxy', 1);
 const port = process.env.PORT || 3000;
 
 const resend = new Resend(process.env.RESEND_API_KEY);
